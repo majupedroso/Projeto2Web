@@ -42,3 +42,49 @@ O projeto foi originalmente desenvolvido no Projeto 1 e expandido com recursos d
 ---
 
 ## Estrutura do Projeto
+
+├── index.html
+├── cadastro.html
+├── adm.html
+├── adm.js
+└── style.css
+│
+└── figs/
+    ├── ods2.png
+    ├── inseguranca-alimentar.png
+    ├── agricultura-familiar.png
+    ├── doacao-alimentos.png
+    └── ods-todos.png
+
+---
+
+## Tecnologias Utilizadas
+
+- **HTML** — estruturação semântica das páginas
+- **CSS** — estilização, layout com Flexbox e CSS Grid, responsividade
+- **Google Fonts** — tipografia com as fontes [Merriweather](https://fonts.google.com/specimen/Merriweather) e [Lato](https://fonts.google.com/specimen/Lato)
+- **Material Icons Outlined** (Google) — ícones ilustrativos ao longo do site
+
+---
+
+## Como Acessar
+
+Acesse o seguinte link: https://majupedroso.github.io/Projeto2Web/
+
+---
+
+## Integrantes
+
+Projeto desenvolvido por:
+
+-Marcelo Yuji Ruiz
+-Maria Julia Pedroso de Oliveira Souza
+
+---
+
+## Referências
+
+- [ONU — ODS 2: Fome Zero e Agricultura Sustentável](https://brasil.un.org/pt-br/sdgs/2)
+- [Pacto Global — ODS 2](https://www.pactoglobal.org.br/ods/2)
+- [FAO Brasil](https://www.fao.org/brasil/pt/)
+- [Banco de Alimentos — Rede Brasileira](https://www.bancodealimentos.org.br/)

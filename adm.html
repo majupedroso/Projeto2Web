@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined">
+    <link rel="stylesheet" href="style.css">
+    <title>Administração</title>
+</head>
+<body>
+    <header>
+        <div class="header-logo">
+            <i class="material-icons-outlined">eco</i>
+            <span>Fome Zero</span>
+        </div>
+        <p class="header-sub">Juntos por um mundo sem fome</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="cadastro.html">Cadastro</a>
+        <a href="adm.html" class="cadast">Adm</a>
+    </nav>
+
+    <main>
+        <section>
+            <h1>Administração de Usuários</h1>
+            <div class="adm-container">
+                <input type="text" id="nome" placeholder="Nome do usuário">
+                <input type="email" id="email" placeholder="E-mail">
+                <div class="botoes">
+                    <button id="cadastrar">Cadastrar</button>
+                    <button id="limpar">Limpar</button>
+                    <button id="apagarTudo">Excluir Todos</button>
+                </div>
+                <input type="text" id="pesquisa" placeholder="Pesquisar...">
+                <ul id="listaUsuarios"></ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="coluna">
+                <p>
+                    <i class="material-icons-outlined">eco</i>
+                    <strong>Fome Zero — ODS 2</strong>
+                </p>
+                <p>Projeto desenvolvido para a disciplina de<br>
+                Programação Web Front-End — UTFPR 2026</p>
+            </div>
+
+            <div class="coluna">
+                <p>
+                    <i class="material-icons-outlined">mail</i>
+                    Contato:<br>
+                    <a href="mailto:marceloyuji@alunos.utfpr.edu.br">marceloyuji@alunos.utfpr.edu.br</a>
+                    <br>
+                    <a href="mailto:mariajuliasouza@alunos.utfpr.edu.br">mariajuliasouza@alunos.utfpr.edu.br</a>
+                </p>
+            </div>
+
+            <div class="coluna">
+                <p>Currículos dos integrantes:</p>
+                <p>
+                    <a href="https://marceloyujiruiz.github.io/Programa-o-Web-Front-End/" target="_blank">Curriculo Marcelo Yuji</a> |
+                    <a href="https://majupedroso.github.io/curriculum-vitae/" target="_blank">Curriculo Maria Julia</a> |
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="adm.js"></script>
+</body>
+</html>

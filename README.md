@@ -43,6 +43,7 @@ O projeto foi originalmente desenvolvido no Projeto 1 e expandido com recursos d
 
 ## Estrutura do Projeto
 
+```
 ├── index.html
 ├── cadastro.html
 ├── adm.html
@@ -55,7 +56,7 @@ O projeto foi originalmente desenvolvido no Projeto 1 e expandido com recursos d
     ├── agricultura-familiar.png
     ├── doacao-alimentos.png
     └── ods-todos.png
-
+```
 ---
 
 ## Tecnologias Utilizadas
